@@ -1,0 +1,108 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+
+}
+.container {
+  max-width: 80%;
+  
+  padding: 34px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+}
+.container h1 {
+  text-align: center;
+  font-size:40px;
+  font-family: "Roboto", sans-serif;
+}
+p {
+  font-size: 25px;
+  font-weight: bold;
+  font-family: "Roboto", sans-serif;
+}
+input,select,textarea {
+  width: 80%;
+  margin: 11px 0px ;
+  padding: 8px;
+  font-size: 24px;
+  border: 2px solid black;
+  border-radius: 6px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  font-family: "Roboto", sans-serif;
+}
+form {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  width:90%;
+}
+.p1{
+  font-size:25 px;
+  color:bisque;
+  font-family: "Roboto", sans-serif;
+}
+.btn {
+  color: white;
+  background: gray;
+  padding: 15px 10px;
+  font-size: 20px;
+  border: 2px solid white;
+  border-radius: 14px;
+  cursor: pointer;
+  margin-top: 20px;
+}
+.bg{
+  width:100%;
+  position: absolute;
+  z-index: -1;
+  opacity:10 ;
+}
+/* style.css */
+.success-message {
+    background-color: #4caf50; /* Green background */
+    color: white;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 5px;
+    text-align: center;
+    font-family: 'Roboto', sans-serif;
+    font-size: 16px;
+    animation: fadeIn 0.5s ease-in-out;
+    display: none; /* Hidden by default */
+}
+
+.error-message {
+    background-color: #f44336; /* Red background */
+    color: white;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 5px;
+    text-align: center;
+    font-family: 'Roboto', sans-serif;
+    font-size: 16px;
+    animation: fadeIn 0.5s ease-in-out;
+    display: none; /* Hidden by default */
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Ensure the container has relative positioning to keep messages inside */
+.container {
+    position: relative;
+}
